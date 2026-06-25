@@ -1,0 +1,193 @@
+[
+  {
+    "id": "mc-solaar-qui-seme-le-vent",
+    "title": "Qui Sème le Vent Récolte le Tempo",
+    "artist": "MC Solaar",
+    "year": 1991,
+    "coverColors": ["#1a0a3e", "#3b1e6e"],
+    "description": "Le premier album de MC Solaar pose les bases d'un rap français intelligent et poétique. Entre jeux de mots sophistiqués et flows millimétrés, Solaar redéfinit ce que le hip-hop francophone peut être.",
+    "context": "1991 — Premier album du rappeur sénégalo-français. Disque d'or, 500 000 ventes.",
+    "tracks": [
+      { "id": "t1", "title": "Qui Sème le Vent Récolte le Tempo", "duration": 218, "audioUrl": "" },
+      { "id": "t2", "title": "Bouge de là", "duration": 204, "audioUrl": "" },
+      { "id": "t3", "title": "Victime de la mode", "duration": 196, "audioUrl": "" }
+    ],
+    "tags": ["classique", "conscient", "poésie"],
+    "genre": "Rap conscient"
+  },
+  {
+    "id": "iam-de-la-planete-mars",
+    "title": "De la Planète Mars",
+    "artist": "IAM",
+    "year": 1991,
+    "coverColors": ["#0a2a1a", "#1a5a3a"],
+    "description": "Le collectif marseillais IAM débarque avec un premier album aux influences orientales et à la conscience sociale affirmée. Les frères Akhenaton et Shurik'n posent les fondations d'un rap du Sud unique en France.",
+    "context": "1991 — Marseille s'impose sur la carte du rap français avec IAM.",
+    "tracks": [
+      { "id": "t1", "title": "Je danse le Mia", "duration": 214, "audioUrl": "" },
+      { "id": "t2", "title": "Nés sous la même étoile", "duration": 223, "audioUrl": "" }
+    ],
+    "tags": ["marseille", "oriental", "conscient"],
+    "genre": "Rap conscient"
+  },
+  {
+    "id": "ntm-paris-sous-les-bombes",
+    "title": "Paris Sous les Bombes",
+    "artist": "Suprême NTM",
+    "year": 1995,
+    "coverColors": ["#3a0a0a", "#7a1a1a"],
+    "description": "Suprême NTM pulvérise les codes avec un album brut, violent et politique. Joey Starr et Kool Shen incarnent la colère des banlieues avec une énergie sans précédent dans le rap hexagonal.",
+    "context": "1995 — Rap engagé, double disque de platine. JoeyStarr et Kool Shen en tête.",
+    "tracks": [
+      { "id": "t1", "title": "La Fièvre", "duration": 231, "audioUrl": "" },
+      { "id": "t2", "title": "Ma Benz", "duration": 195, "audioUrl": "" },
+      { "id": "t3", "title": "Tout n'est pas si facile", "duration": 208, "audioUrl": "" }
+    ],
+    "tags": ["banlieue", "engagement", "paris"],
+    "genre": "Rap contestataire"
+  },
+  {
+    "id": "iam-ecole-du-micro-argent",
+    "title": "L'École du Micro d'Argent",
+    "artist": "IAM",
+    "year": 1997,
+    "coverColors": ["#2a1a00", "#5a3a00"],
+    "description": "Chef-d'œuvre absolu du rap français. Ce double album d'IAM est une fresque sonore et lyrique qui mêle introspection, épopée cosmique et critique sociale. Plus de 600 000 copies vendues.",
+    "context": "1997 — Double album légendaire. Référence absolue du rap FR.",
+    "tracks": [
+      { "id": "t1", "title": "Nés sous la même étoile", "duration": 223, "audioUrl": "" },
+      { "id": "t2", "title": "Demain c'est loin", "duration": 241, "audioUrl": "" },
+      { "id": "t3", "title": "L'Empire du côté obscur", "duration": 267, "audioUrl": "" },
+      { "id": "t4", "title": "Petit frère", "duration": 198, "audioUrl": "" }
+    ],
+    "tags": ["classique", "marseille", "double-album", "philosophie"],
+    "genre": "Rap conscient"
+  },
+  {
+    "id": "oxmo-puccino-lipopette-bar",
+    "title": "Lipopette Bar",
+    "artist": "Oxmo Puccino",
+    "year": 1998,
+    "coverColors": ["#1a0a2e", "#3a1a5e"],
+    "description": "Oxmo Puccino impose son style cinématographique et mélancolique avec ce premier album culte. Ses récits noirs de la nuit parisienne et son flow unique en font l'un des rappeurs les plus originaux de sa génération.",
+    "context": "1998 — Rap sombre et cinématographique. Culte underground.",
+    "tracks": [
+      { "id": "t1", "title": "L'Enfant seul", "duration": 243, "audioUrl": "" },
+      { "id": "t2", "title": "Mama", "duration": 217, "audioUrl": "" }
+    ],
+    "tags": ["mélancolie", "nuit", "cinema", "underground"],
+    "genre": "Rap atmosphérique"
+  },
+  {
+    "id": "booba-pantheon",
+    "title": "Panthéon",
+    "artist": "Booba",
+    "year": 2004,
+    "coverColors": ["#0a0a1a", "#1a1a3a"],
+    "description": "Booba s'impose comme le roi incontesté du rap français avec un album agressif, arrogant et brillamment produit. Son style unique mêlant argot des cités, culture pop et références historiques redéfinit le rap hexagonal.",
+    "context": "2004 — Booba s'installe au sommet. Disque de platine.",
+    "tracks": [
+      { "id": "t1", "title": "Pitbull", "duration": 198, "audioUrl": "" },
+      { "id": "t2", "title": "Temps mort", "duration": 223, "audioUrl": "" },
+      { "id": "t3", "title": "Bonheur ou paradis", "duration": 214, "audioUrl": "" }
+    ],
+    "tags": ["trap", "freestyle", "rue", "92i"],
+    "genre": "Rap Trap/Rue"
+  },
+  {
+    "id": "nekfeu-cyborg",
+    "title": "Cyborg",
+    "artist": "Nekfeu",
+    "year": 2015,
+    "coverColors": ["#001a2a", "#002a4a"],
+    "description": "Nekfeu explose tous les compteurs avec son premier album solo — 200 000 ventes en une semaine. Entre textes introspectifs et productions electro-rap, il incarne la nouvelle vague du rap hexagonal.",
+    "context": "2015 — Disque de platine en 5 jours. Record historique.",
+    "tracks": [
+      { "id": "t1", "title": "Étoiles", "duration": 198, "audioUrl": "" },
+      { "id": "t2", "title": "Selfie", "duration": 187, "audioUrl": "" },
+      { "id": "t3", "title": "On verra", "duration": 203, "audioUrl": "" }
+    ],
+    "tags": ["lyrisme", "electro", "paris", "s-crew"],
+    "genre": "Rap Nouvelle vague"
+  },
+  {
+    "id": "pnl-dans-la-legende",
+    "title": "Dans la Légende",
+    "artist": "PNL",
+    "year": 2016,
+    "coverColors": ["#0a1a0a", "#1a3a1a"],
+    "description": "Les frères Ademo et N.O.S révolutionnent le rap français avec une esthétique mélancolique et hypnotique. Des flows murmurants sur des beats planants, PNL impose un univers à part entière.",
+    "context": "2016 — Révolution trap mélancolique. 2 millions de streams dès le 1er jour.",
+    "tracks": [
+      { "id": "t1", "title": "Jusqu'au dernier gramme", "duration": 187, "audioUrl": "" },
+      { "id": "t2", "title": "Naha", "duration": 203, "audioUrl": "" },
+      { "id": "t3", "title": "Blanka", "duration": 178, "audioUrl": "" }
+    ],
+    "tags": ["trap", "mélancolie", "cité", "duo"],
+    "genre": "Trap mélancolique"
+  },
+  {
+    "id": "orelsan-fete-est-finie",
+    "title": "La Fête est Finie",
+    "artist": "Orelsan",
+    "year": 2017,
+    "coverColors": ["#1e1000", "#3e2000"],
+    "description": "Orelsan signe son chef-d'œuvre avec un album concept sur la trentaine et les doutes existentiels. Textes précis, productions soignées, storytelling irréprochable — victoire aux Victoires de la Musique.",
+    "context": "2017 — Album de l'année aux Victoires. Récit d'une génération.",
+    "tracks": [
+      { "id": "t1", "title": "Tout va bien", "duration": 201, "audioUrl": "" },
+      { "id": "t2", "title": "La fête est finie", "duration": 218, "audioUrl": "" },
+      { "id": "t3", "title": "Notes pour trop tard", "duration": 235, "audioUrl": "" }
+    ],
+    "tags": ["concept", "narration", "caen", "victoires"],
+    "genre": "Rap narratif"
+  },
+  {
+    "id": "ninho-mils",
+    "title": "M.I.L.S.",
+    "artist": "Ninho",
+    "year": 2018,
+    "coverColors": ["#001428", "#002848"],
+    "description": "Ninho s'impose comme le nouveau roi des streams avec M.I.L.S. Son rap mélodieux, ses histoires de rue et son charisme naturel en font la star de la 3e génération du rap français.",
+    "context": "2018 — Record de streams en France. Génération Spotify.",
+    "tracks": [
+      { "id": "t1", "title": "Maman j'ai menti", "duration": 187, "audioUrl": "" },
+      { "id": "t2", "title": "Destin", "duration": 193, "audioUrl": "" },
+      { "id": "t3", "title": "Millions", "duration": 178, "audioUrl": "" }
+    ],
+    "tags": ["mélodique", "street", "streaming", "3ème génération"],
+    "genre": "Rap mélodique"
+  },
+  {
+    "id": "sch-jvlivs",
+    "title": "JVLIVS",
+    "artist": "SCH",
+    "year": 2019,
+    "coverColors": ["#1a0000", "#2e0000"],
+    "description": "SCH livre un album sombre et cinématographique qui le place au sommet du rap marseillais contemporain. Inspiré de la Rome antique, JVLIVS est une œuvre de dark trap à l'atmosphère unique.",
+    "context": "2019 — Marseille dark trap. Concept album référence.",
+    "tracks": [
+      { "id": "t1", "title": "Validée", "duration": 178, "audioUrl": "" },
+      { "id": "t2", "title": "JVLIVS", "duration": 198, "audioUrl": "" },
+      { "id": "t3", "title": "Beau Gosse", "duration": 185, "audioUrl": "" }
+    ],
+    "tags": ["dark", "marseille", "cinéma", "trap"],
+    "genre": "Dark Trap"
+  },
+  {
+    "id": "damso-qalf",
+    "title": "QALF",
+    "artist": "Damso",
+    "year": 2020,
+    "coverColors": ["#001a1a", "#003a3a"],
+    "description": "Damso atteint des sommets d'introspection avec QALF. Le rappeur belge explore ses contradictions avec une honnêteté brutale sur des productions minimalistes hypnotiques. Album numéro 1 en Belgique et France.",
+    "context": "2020 — Introspection totale. Double platine en Belgique et France.",
+    "tracks": [
+      { "id": "t1", "title": "Je cours", "duration": 192, "audioUrl": "" },
+      { "id": "t2", "title": "Meurtre & Violence", "duration": 203, "audioUrl": "" },
+      { "id": "t3", "title": "C'est la vie", "duration": 187, "audioUrl": "" }
+    ],
+    "tags": ["introspection", "belgique", "minimaliste", "platine"],
+    "genre": "Rap introspectif"
+  }
+]
