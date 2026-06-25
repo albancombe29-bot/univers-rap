@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #0d0d0d;
+  color: #ffffff;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3a3a;
+}
+
+/* Timeline horizontal scroll */
+.timeline-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #2a2a2a transparent;
+  scroll-behavior: smooth;
+  cursor: grab;
+}
+.timeline-scroll:active {
+  cursor: grabbing;
+}
+
+/* CD disc gradient */
+.cd-disc {
+  background: conic-gradient(
+    from 0deg,
+    #c0c0c0 0deg,
+    #f8f8ff 30deg,
+    #e8d8f0 60deg,
+    #d0e8f8 90deg,
+    #c8f0e0 120deg,
+    #f0f0c8 150deg,
+    #f8d8c8 180deg,
+    #f0c8d8 210deg,
+    #e0c8f0 240deg,
+    #c8d8f8 270deg,
+    #c8f0d8 300deg,
+    #d8f0c8 330deg,
+    #c0c0c0 360deg
+  );
+}
+
+/* Gradient fade on timeline right side */
+.timeline-fade-right::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 200px;
+  background: linear-gradient(to right, transparent, #0d0d0d);
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Gradient fade on timeline left side */
+.timeline-fade-left::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 60px;
+  background: linear-gradient(to left, transparent, #0d0d0d);
+  pointer-events: none;
+  z-index: 10;
+}
